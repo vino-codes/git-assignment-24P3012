@@ -18,3 +18,16 @@ public class Student {
         return (marks1 + marks2 + marks3) / 3;
     }
 }
+public String grade() {
+    double avg = average();
+
+    if (avg >= 90) {
+        return "A";
+    } else if (avg >= 80) {
+        return "B";
+    } else if (avg >= 70) {
+        return "C";
+    } else {
+        return "F";
+    }
+}
