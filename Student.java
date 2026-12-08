@@ -17,7 +17,7 @@ public class Student {
     public double average() {
         return (marks1 + marks2 + marks3) / 3;
     }
-}
+
 public String grade() {
     double avg = average();
 
@@ -31,4 +31,5 @@ if (avg >= 90) {
     return "F";
 }
 
+}
 }
